@@ -1,0 +1,4 @@
+openai
+pandas
+anthropic
+# I'll add anthropic in case we want to compare models like Claude. It's good to have it ready.
